@@ -1,0 +1,323 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&family=PT+Sans+Narrow:wght@400;700&family=Pixelify+Sans:wght@400..700&family=Source+Code+Pro:ital,wght@0,200..900;1,200..900&display=swap');
+
+body {
+    font-family: Nunito, sans-serif;
+    height: 768px;
+    overflow: hidden;
+}
+
+
+.header {
+    position: fixed;
+    top: 0;
+    left: 20px;
+    right: 20px;
+    height: 60px;
+    background: transparent;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+    z-index: 1000;
+}
+
+.header-btn {
+    padding: 10px 20px;
+    background: #979797;
+    border: none;
+    border-radius: 0 0 15px 15px;
+    height: 70px;
+    transition: all 0.3s ease;
+}
+
+.header-btn:hover {
+    background: #5a6fd8;
+    transform: translateY(-2px);
+}
+
+.container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    height: 100vh;
+    position: relative;
+}
+
+.divider {
+    position: absolute;
+    left: 50%;
+    top: 0;
+    bottom: 0;
+    width: 2px;
+    background: #ccc;
+    box-shadow: 
+    2px 0 8px rgba(0, 0, 0, 0.2),
+    -2px 0 8px rgba(0, 0, 0, 0.2);
+    transform: translateX(-50%);
+    z-index: 10;
+}
+
+.left-panel, .right-panel {
+    position: relative;
+    color: black;
+    margin: 20px;
+}
+.left-panel {
+    grid-column: 1;
+}
+
+.right-panel {
+    grid-column: 2;
+}
+
+.letter {
+    height: 650px;
+    width: auto;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 10px;
+    backdrop-filter: blur(10px);
+    transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.letter-hidden {
+    display: none;
+}
+
+.letter-visible {
+    display: block;
+}
+
+h1 {
+    margin-top: 0px;
+    font-size: 230px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    font-weight: 900;
+    padding: 0;
+    margin-bottom: -50px;
+    letter-spacing: -10px;
+}
+
+p {
+    margin: 40px 0 40px 40px;
+}
+
+.animation-box {
+    height: 220px;
+    width: 86%;
+    background-color: #dbdbdb;
+    border-radius: 10px;
+    margin: 40px 0 40px 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-weight: bold;
+}
+
+
+
+
+.navigation {
+    position: fixed;
+    bottom: 0px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 80px;
+    z-index: 100;
+}
+
+.nav-btn {
+    width: 250px;
+    padding: 12px 24px;
+    font-size: 16px;
+    background: #dbdbdb;
+    border: none;
+    border-radius: 15px 15px 0 0;
+    cursor: pointer;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    transition: all 0.3s ease;
+}
+
+.nav-btn:hover {
+    background: white;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+}
+
+.nav-btn:active {
+    transform: translateY(0);
+}
+
+.nav-btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    transform: none;
+}
+
+
+/* Медиазапрос для горизонтального мобильного */
+@media (max-width: 920px) and (max-height: 420px) {
+    body {
+        height: 360px;
+        overflow: hidden;
+    }
+    
+    .header {
+        left: 10px;
+        right: 10px;
+        height: 40px;
+        padding: 0 10px;
+    }
+    
+    .header-btn {
+        padding: 8px 16px;
+        height: 50px;
+        border-radius: 0 0 10px 10px;
+    }
+    
+    .container {
+        grid-template-columns: 1fr 1fr;
+        height: 100vh;
+    }
+    
+   .divider {
+        left: 50%;
+        top: 0;
+        width: 2px;
+        height: 100%;
+        transform: translateX(-50%);
+        box-shadow: 
+            2px 0 8px rgba(0, 0, 0, 0.2),
+            -2px 0 8px rgba(0, 0, 0, 0.2);
+    }
+    
+    .left-panel, .right-panel {
+        margin: 0px;
+        
+    }
+
+    .left-panel {
+        grid-column: 1;
+    }
+
+    .right-panel {
+        grid-column: 2;
+    }
+    
+    .letter {
+        height: 140px;
+        border-radius: 8px;
+    }
+    
+    h1 {
+        font-size: 180px;
+        margin-bottom: -40px;
+        margin-top: -20px;
+        letter-spacing: -5px;
+    }
+    
+    p {
+        margin: 15px 0 15px 15px;
+        font-size: 12px;
+    }
+    
+    .animation-box {
+        height: 70px;
+        width: 90%;
+        margin: 15px auto;
+        border-radius: 8px;
+    }
+    
+    .navigation {
+        bottom: 0;
+        gap: 20px;
+    }
+    
+    .nav-btn {
+        width: 160px;
+        padding: 8px 16px;
+        font-size: 12px;
+        border-radius: 10px 10px 0 0;
+    }
+    
+    .btn-icon {
+        width: 20px;
+        height: 20px;
+    }
+}
+
+/* Медиазапрос для вертикального планшета */
+@media (max-width: 768px) and (orientation: portrait) {
+    body {
+        height: 100vh;
+        overflow: auto;
+    }
+    
+    .container {
+        grid-template-columns: 1fr;
+        grid-template-rows: 1fr;
+    }
+    
+    .divider {
+        display: none;
+    }
+    
+    .left-panel {
+        grid-column: 1;
+        grid-row: 1;
+    }
+    
+    .right-panel {
+        grid-column: 1;
+        grid-row: 1;
+    }
+    
+    .letter {
+        height: auto;
+        min-height: 500px;
+        margin: 10px;
+    }
+    
+    h1 {
+        font-size: 180px;
+        margin-bottom: -30px;
+        margin-top: 10px;
+    }
+    
+    p {
+        margin: 30px 20px;
+        font-size: 14px;
+    }
+    
+    .animation-box {
+        height: 150px;
+        width: 90%;
+        margin: 30px auto;
+    }
+    
+    .navigation {
+        bottom: 10px;
+        gap: 40px;
+    }
+    
+    .nav-btn {
+        width: 200px;
+        padding: 10px 20px;
+        font-size: 14px;
+    }
+    
+    .header {
+        left: 10px;
+        right: 10px;
+        padding: 0 10px;
+    }
+    
+    .header-btn {
+        padding: 8px 16px;
+        height: 60px;
+        border-radius: 0 0 12px 12px;
+    }
+}
