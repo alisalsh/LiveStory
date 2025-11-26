@@ -25,6 +25,7 @@ h2 {
   font-weight: 700;
   font-size: 40px;
   font-style: bold;
+  margin: 20px 0;
 }
 
 h3 {
@@ -48,6 +49,7 @@ p {
   font-size: 18px;
   font-weight: 600;
   font-style: semibold;
+  margin: 10px;
 }
 
 a:active,
@@ -266,11 +268,16 @@ main>div {
 }
 
 footer {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
   background-color: var(--first-color);
 }
 
 footer>div {
+
   padding: 22px 80px;
+  gap: 30px;
 }
 
 footer>div>p {
@@ -309,32 +316,35 @@ footer>div>h2 {
 }
 
 #social{
+  margin: 10px 0;
   display: flex;
   gap: 16px;
 }
-
+main{
+  margin-bottom: 100px;
+}
 #main_img {
+  margin: 20px 0;
   height: 500px;
   width: 360px;
-  background-color: #ff6e75;
+  border-radius: 20px;
 }
 
 #conteiner {
   display: flex;
   flex-direction: column;
-  padding: 0 80px;
+  padding: 40px 100px;
+  gap: 10px;
+}
+
+#conteiner > button{
+  margin-top: 30px;
 }
 
 #book_page {
   display: flex;
+  align-items: start;
+  justify-self: center;
   padding: 22px 80px;
 }
 
-#conteiner>button {
-  background-color: var(--first-color);
-  height: 50px;
-  border-radius: 20px;
-  font-family: "Nunito", sans-serif;
-  font-size: 24px;
-  font-weight: 600;
-}
