@@ -175,3 +175,9 @@ style.textContent = `
     }
 `;
 document.head.appendChild(style);
+
+
+function goHome() {
+    console.log('Функция goHome вызвана!');
+    window.location.href = 'sitehomepage.html';
+}
