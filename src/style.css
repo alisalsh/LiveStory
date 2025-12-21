@@ -23,7 +23,7 @@ body {
 
 .header-btn {
     padding: 10px 20px;
-    background: #979797;
+    background: #5a6fd8;
     border: none;
     border-radius: 0 0 15px 15px;
     height: 70px;
@@ -95,29 +95,28 @@ h1 {
     text-align: center;
     font-weight: 900;
     padding: 0;
-    margin-bottom: -50px;
+    margin-bottom: -40px;
     letter-spacing: -10px;
 }
 
 p {
-    margin: 40px 0 40px 40px;
+    margin-left: 90px;
+    font-size: 18px;
+    font-weight: 800;
 }
 
 .animation-box {
-    height: 220px;
-    width: 86%;
-    background-color: #dbdbdb;
-    border-radius: 10px;
-    margin: 40px 0 40px 40px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    color: white;
-    font-weight: bold;
+    width: 400px;
+    height: 300px;
+    margin-left: 40px;
 }
 
-
-
+.animation-box video {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+}
 
 .navigation {
     position: fixed;
@@ -133,16 +132,17 @@ p {
     width: 250px;
     padding: 12px 24px;
     font-size: 16px;
-    background: #dbdbdb;
+    background: #5a6fd8;
     border: none;
     border-radius: 15px 15px 0 0;
     cursor: pointer;
     box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
     transition: all 0.3s ease;
+    color: white;
 }
 
 .nav-btn:hover {
-    background: white;
+    background: #5a6fd8;
     transform: translateY(-2px);
     box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
 }
@@ -282,20 +282,19 @@ p {
     }
     
     h1 {
-        font-size: 180px;
+        font-size: 250px;
         margin-bottom: -30px;
         margin-top: 10px;
     }
     
     p {
-        margin: 30px 20px;
-        font-size: 14px;
+        font-size: 20px;
+        margin-left: 200px;
     }
     
     .animation-box {
-        height: 150px;
-        width: 90%;
-        margin: 30px auto;
+        height: 700px;
+        margin: -130px 0 0 150px;
     }
     
     .navigation {

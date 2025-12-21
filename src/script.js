@@ -146,9 +146,32 @@ document.addEventListener('DOMContentLoaded', () => {
         window.panelManager.goToIndex(0);
     });
     
-    document.getElementById('menuBtn').addEventListener('click', () => {
-        console.log('Меню открыто');
-    });
 });
 
 
+function playVideoOnce(element) {
+    const video = element.querySelector('video');
+
+    if (video.paused) {
+        video.controls = false;
+        video.play();
+        
+        video.onended = function() {
+            setTimeout(() => {
+                video.currentTime = 0;
+            }, 300);
+        };
+    }
+}
+
+
+style = document.createElement('style');
+style.textContent = `
+    .animation-box video::-webkit-media-controls {
+        display: none !important;
+    }
+    .animation-box video::-moz-media-controls {
+        display: none !important;
+    }
+`;
+document.head.appendChild(style);
