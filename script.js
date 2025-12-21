@@ -26,6 +26,11 @@ function openBook() {
     window.location.href = 'book.html';
 }
 
+function openBookStory() {
+    console.log('Функция openBook вызвана!');
+    window.location.href = 'index.html';
+}
+
 document.addEventListener('DOMContentLoaded', function () {
     const navLinks = document.querySelectorAll('#header_titles a');
 

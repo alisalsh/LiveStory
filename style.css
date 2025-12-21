@@ -71,7 +71,7 @@ header {
 
 #header_titles {
   display: flex;
-  gap: 40px;
+  gap: auto;
   color: black;
 }
 
@@ -348,3 +348,490 @@ main{
   padding: 22px 80px;
 }
 
+#dino_hero{
+  display: flex;
+  flex-direction: row;
+  margin: 0;
+  padding: 0;
+}
+
+
+
+@media (max-width: 768px) {
+  h1 {
+    font-size: 32px;
+    text-align: center;
+  }
+  
+  h2 {
+    font-size: 28px;
+    text-align: center;
+  }
+  
+  h3 {
+    font-size: 22px;
+    text-align: center;
+  }
+  
+  h4 {
+    font-size: 16px;
+  }
+  
+  p {
+    font-size: 16px;
+    text-align: center;
+  }
+
+  header {
+    padding: 22px 80px;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+  }
+  
+  #header_titles {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+  }
+  
+  #header_titles a {
+    font-size: 14px;
+  }
+  
+  header img {
+    width: 120px;
+  }
+
+  #dino_hero {
+    flex-direction: column-reverse;
+    align-items: center;
+    padding: 20px;
+  }
+  
+  #hero {
+    padding: 20px;
+    text-align: center;
+  }
+  
+  #hero h1 {
+    font-size: 28px;
+  }
+  
+  #hero p {
+    font-size: 16px;
+    line-height: 1.4;
+  }
+  
+  #dino_hero img {
+    width: 80%;
+    max-width: 100px;
+    margin-bottom: 20px;
+  }
+
+  #buttons {
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    padding-top: 30px;
+  }
+  
+  #start_but,
+  #start_but_second {
+    width: 100%;
+    max-width: 300px;
+    height: 50px;
+    font-size: 16px;
+    border-radius: 20px;
+  }
+
+  main > div {
+    padding: 40px 20px;
+  }
+
+  #about + p {
+    text-align: center;
+    line-height: 1.4;
+  }
+
+  #howitworks {
+    flex-direction: column;
+    gap: 30px;
+    align-items: center;
+  }
+  
+  #person {
+    align-items: center;
+    text-align: center;
+    width: 100%;
+    max-width: 200px;
+  }
+  
+  #person img {
+    width: 80px;
+    height: 80px;
+  }
+  
+  #person h4 {
+    font-size: 16px;
+    line-height: 1.3;
+  }
+
+  /* Книги */
+  #books_fr {
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+  }
+  
+  #books_fr > div {
+    display: none; 
+  }
+  
+  #book_section {
+    flex-direction: column;
+    align-items: center;
+    gap: 40px;
+    margin-top: 20px;
+  }
+  
+  #book {
+    align-items: center;
+  }
+  
+  #book > img {
+    width: 250px;
+    height: 320px;
+  }
+  
+  .new {
+    position: relative;
+    right: auto;
+    margin-top: 20px;
+  }
+
+  .blur-overlay {
+    width: 250px;
+    height: 320px;
+  }
+
+  
+  #pnew {
+    transform: translate(0%, 200%);
+    font-size: 14px;
+    padding: 10px;
+  }
+
+  /* Вопросы */
+  #faq_section {
+    gap: 15px;
+  }
+  
+  #question {
+    padding: 15px;
+  }
+  
+  #question > div:first-child p {
+    font-size: 14px;
+    line-height: 1.4;
+    margin-right: 10px;
+  }
+  
+  .answer p {
+    font-size: 14px;
+    line-height: 1.4;
+  }
+  
+  #question > div svg {
+    width: 30px;
+    height: 30px;
+    flex-shrink: 0;
+  }
+
+  /* Футер */
+  footer > div {
+    padding: 40px 20px;
+  }
+  
+  #dino {
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+    text-align: center;
+  }
+  
+  #dino > div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  #politic {
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+  }
+  
+  #politic > p {
+    font-size: 14px;
+    text-align: center;
+  }
+  
+  #pochta {
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 20px;
+  }
+  
+  #pochta > p {
+    font-size: 14px;
+  }
+  
+  #dino > img {
+    width: 100px;
+  }
+
+  #book_page {
+    padding: 20px;
+    flex-direction: column;
+  }
+  
+  #conteiner {
+    padding: 20px;
+  }
+  
+  #main_img {
+    width: 100%;
+    max-width: 300px;
+    height: auto;
+    margin: 0 auto 20px;
+  }
+}
+
+@media (min-width: 769px) and (max-width: 1023px) {
+  h1 {
+    font-size: 36px;
+  }
+  
+  h2 {
+    font-size: 30px;
+  }
+  
+  h3 {
+    font-size: 24px;
+  }
+
+  header {
+    padding: 10px 30px;
+  }
+  
+  #header_titles {
+    gap: 25px;
+  }
+
+  #hero {
+    padding: 40px 30px 60px;
+  }
+  
+  #buttons {
+    padding-top: 40px;
+  }
+  
+  #start_but,
+  #start_but_second {
+    width: 240px;
+    height: 56px;
+    font-size: 18px;
+  }
+  
+  #start_but_second {
+    width: 300px;
+  }
+
+  #dino_hero {
+    flex-direction: row;
+    padding: 30px;
+  }
+
+  #dino_hero  img {
+    height: auto;
+    width: 100px;
+  }
+  
+  #dino_hero img {
+    width: 200px;
+  }
+
+  main > div {
+    padding: 50px 30px;
+  }
+
+  #howitworks {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+  }
+  
+  #person {
+    width: 150px;
+  }
+  
+  #person img {
+    width: 100px;
+    height: 100px;
+  }
+
+  #book_section {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 40px;
+  }
+  
+  #book > img {
+    width: 220px;
+    height: 300px;
+  }
+  
+  .new {
+    position: relative;
+    right: auto;
+  }
+
+  footer > div {
+    padding: 50px 30px;
+  }
+  
+  #politic {
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+  }
+}
+
+@media (min-width: 1024px) and (max-width: 1199px) {
+  h1 {
+    font-size: 42px;
+  }
+  
+  h2 {
+    font-size: 34px;
+  }
+  
+  h3 {
+    font-size: 24px;
+  }
+
+  header {
+    padding: 22px 50px;
+  }
+  
+  #header_titles {
+    gap: 35px;
+  }
+
+  #hero {
+    padding: 60px 50px 80px;
+  }
+
+  #buttons {
+    gap: 20px;
+  }
+  
+  #start_but,
+  #start_but_second {
+    width: 260px;
+    height: 56px;
+    font-size: 18px;
+  }
+
+  #dino_hero img {
+    max-width: 400px;
+  }
+
+  main > div {
+    padding: 60px 50px;
+  }
+
+  #howitworks {
+    gap: 40px;
+  }
+  
+  #person img {
+    width: 90px;
+    height: 90px;
+  }
+
+  #book_section {
+    gap: 40px;
+  }
+  
+  #book > img {
+    height: 360px;
+  }
+
+  footer {
+    padding: 60px 50px 50px;
+  }
+}
+
+@media (min-width: 1200px) {
+  h1 {
+    font-size: 48px;
+  }
+  
+  h2 {
+    font-size: 38px;
+  }
+
+  header {
+    padding: 10px 50px;
+  }
+  
+  #header_titles {
+    gap: auto;
+  }
+
+  #hero {
+    padding: 80px 80px 100px;
+  }
+
+  #start_but,
+  #start_but_second {
+    width: 280px;
+    height: 70px;
+    font-size: 20px;
+  }
+  
+  #start_but_second {
+    width: 380px;
+  }
+
+  #dino_hero img {
+    max-width: 450px;
+  }
+
+  main > div {
+    padding: 80px;
+  }
+
+  #howitworks {
+    gap: 50px;
+  }
+  
+  #person img {
+    width: 100px;
+    height: 100px;
+  }
+
+  #book_section {
+    gap: 50px;
+  }
+  
+  #book > img {
+    height: 400px;
+  }
+
+  footer {
+    padding: 80px 80px 60px;
+  }
+}
