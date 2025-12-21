@@ -229,3 +229,8 @@ document.addEventListener('DOMContentLoaded', function() {
         });
     });
 });
+
+function goHome() {
+    console.log('Функция goHome вызвана!');
+    window.location.href = 'sitehomepage.html';
+}
