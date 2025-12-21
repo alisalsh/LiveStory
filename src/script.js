@@ -2,12 +2,63 @@ class PanelManager {
     constructor() {
         this.leftPanels = document.querySelectorAll('.left-panel .letter');
         this.rightPanels = document.querySelectorAll('.right-panel .letter');
+        this.leftPanelContainer = document.querySelector('.left-panel');
+        this.rightPanelContainer = document.querySelector('.right-panel');
         this.prevBtn = document.getElementById('prevBtn');
         this.nextBtn = document.getElementById('nextBtn');
         
         this.currentIndex = 0;
         this.updateMaxIndex();
         this.init();
+        this.setupResponsive();
+    }
+    
+    setupResponsive() {
+        const mediaQuery = window.matchMedia("(max-width: 768px) and (orientation: portrait)");
+        
+        const handleOrientationChange = (e) => {
+            if (e.matches) {
+                // Вертикальный режим - объединяем все панели в один контейнер
+                this.mergePanelsForVertical();
+            } else {
+                // Горизонтальный режим - возвращаем обратно
+                this.restorePanelsForHorizontal();
+            }
+            this.updateMaxIndex();
+            this.updateView();
+        };
+        
+        mediaQuery.addEventListener('change', handleOrientationChange);
+        handleOrientationChange(mediaQuery);
+    }
+    
+    mergePanelsForVertical() {
+        // Создаем единый контейнер для вертикального режима
+        const allPanels = [...this.leftPanels, ...this.rightPanels];
+        
+        // Очищаем оба контейнера
+        this.leftPanelContainer.innerHTML = '';
+        this.rightPanelContainer.innerHTML = '';
+        
+        // Помещаем все панели в левый контейнер
+        allPanels.forEach(panel => {
+            panel.style.order = panel.dataset.index; // Сохраняем порядок
+            this.leftPanelContainer.appendChild(panel);
+        });
+        
+        // Скрываем правый контейнер
+        this.rightPanelContainer.style.display = 'none';
+    }
+    
+    restorePanelsForHorizontal() {
+        this.rightPanelContainer.style.display = 'block';
+        this.leftPanels.forEach(panel => {
+            this.leftPanelContainer.appendChild(panel);
+        });
+        
+        this.rightPanels.forEach(panel => {
+            this.rightPanelContainer.appendChild(panel);
+        });
     }
     
     updateMaxIndex() {
@@ -137,15 +188,8 @@ class PanelManager {
 }
 
 
-
-
 document.addEventListener('DOMContentLoaded', () => {
     window.panelManager = new PanelManager();
-    
-    document.getElementById('homeBtn').addEventListener('click', () => {
-        window.panelManager.goToIndex(0);
-    });
-    
 });
 
 
@@ -176,6 +220,15 @@ style.textContent = `
 `;
 document.head.appendChild(style);
 
+document.addEventListener('DOMContentLoaded', function() {
+    const playButtons = document.querySelectorAll('.play-btn');
+    
+    playButtons.forEach(button => {
+        button.addEventListener('click', function() {
+            console.log('кнопка нажата');
+        });
+    });
+});
 
 function goHome() {
     console.log('Функция goHome вызвана!');

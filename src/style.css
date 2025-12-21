@@ -158,6 +158,29 @@ p {
 }
 
 
+.play-btn {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    width: 40px;
+    height: 40px;
+    background: rgba(90, 111, 216, 0.8);
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+    z-index: 100;
+}
+
+.play-btn:hover {
+    background: #5a6fd8;
+    transform: scale(1.1);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
 /* Медиазапрос для горизонтального мобильного */
 @media (max-width: 920px) and (max-height: 420px) {
     body {
@@ -209,7 +232,6 @@ p {
     
     .letter {
         height: 140px;
-        border-radius: 8px;
     }
     
     h1 {
@@ -220,17 +242,23 @@ p {
     }
     
     p {
-        margin: 15px 0 15px 15px;
+        margin: 0;
         font-size: 12px;
+        padding-left: 15px;
+        position: absolute;
+        top: 210px;
+        left: 0;
+        z-index: 1;
     }
     
     .animation-box {
-        height: 70px;
-        width: 90%;
-        margin: 15px auto;
-        border-radius: 8px;
+        height: 160px;
+        position: absolute;
+        left:20px;
+        top: 230px; 
+        z-index: 0;
     }
-    
+
     .navigation {
         bottom: 0;
         gap: 20px;
@@ -253,7 +281,7 @@ p {
 @media (max-width: 768px) and (orientation: portrait) {
     body {
         height: 100vh;
-        overflow: auto;
+        overflow: hidden;
     }
     
     .container {
@@ -297,6 +325,7 @@ p {
         margin: -130px 0 0 150px;
     }
     
+    
     .navigation {
         bottom: 10px;
         gap: 40px;
@@ -318,5 +347,85 @@ p {
         padding: 8px 16px;
         height: 60px;
         border-radius: 0 0 12px 12px;
+    }
+}
+
+/* Медиазапрос для вертикального мобильного */
+@media (max-width: 480px) and (orientation: portrait) {
+    body {
+        height: 100vh;
+        overflow: hidden;
+    }
+    
+    .container {
+        grid-template-columns: 1fr;
+        grid-template-rows: 1fr;
+    }
+    
+    .divider {
+        display: none;
+    }
+    
+    .left-panel {
+        grid-column: 1;
+        grid-row: 1;
+    }
+    
+    .right-panel {
+        grid-column: 1;
+        grid-row: 1;
+    }
+    
+    .letter {
+        height: auto;
+        min-height: 300px;
+        margin: 10px;
+    }
+    
+    h1 {
+        font-size: 200px;
+        margin-bottom: -50px;
+        margin-top: 60px;
+        letter-spacing: -5px;
+        display: flex;
+        justify-content: center;
+    }
+    
+    p {
+        font-size: 18px;
+        margin-left: 50px;
+        margin-bottom: 10px;
+        position: static;
+    }
+    
+    .animation-box {
+        height: 500px;
+        margin: 20px;
+        position: static;
+        top: auto;
+        left: auto;
+    }
+    
+    .navigation {
+        bottom: 10px;
+        gap: 20px;
+    }
+    
+    .nav-btn {
+        width: 180px;
+        padding: 8px 16px;
+        font-size: 14px;
+    }
+    
+    .header {
+        left: 10px;
+        right: 10px;
+        padding: 0 10px;
+    }
+    
+    .header-btn {
+        padding: 6px 12px;
+        height: 50px;
+        border-radius: 0 0 10px 10px;
     }
 }
