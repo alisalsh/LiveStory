@@ -23,7 +23,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
 function openBook() {
     console.log('Функция openBook вызвана!');
-    window.location.href = 'book.html';
+    window.location.href = 'src/book.html';
 }
 
 function openBookStory() {
