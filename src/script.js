@@ -220,17 +220,70 @@ style.textContent = `
 `;
 document.head.appendChild(style);
 
-document.addEventListener('DOMContentLoaded', function() {
-    const playButtons = document.querySelectorAll('.play-btn');
-    
-    playButtons.forEach(button => {
-        button.addEventListener('click', function() {
-            console.log('кнопка нажата');
-        });
-    });
-});
+
 
 function goHome() {
     console.log('Функция goHome вызвана!');
     window.location.href = 'sitehomepage.html';
 }
+
+
+document.addEventListener('DOMContentLoaded', function() {
+    const audioMap = {
+        'Аа': 'Альпака.mp3',
+        'Бб': 'Баран.mp3',
+        'Вв': 'Верблюд.mp3',
+        'Гг': 'Гусь.mp3',
+        'Дд': 'Дракон.mp3',
+        'Ее': 'Енот.mp3',
+        'Ёё': 'Ёж.mp3',
+        'Жж': 'Жираф.mp3',
+        'Зз': 'Заяц.mp3',
+        'Ии': 'Индюк.mp3',
+        'Йй': 'Йогурт.mp3',
+        'Кк': 'Кот.mp3',
+        'Лл': 'Лама.mp3',
+        'Мм': 'Мышь.mp3',
+        'Нн': 'Носорог.mp3',
+        'Оо': 'Олень.mp3',
+        'Пп': 'Пингвин.mp3',
+        'Рр': 'Рыба.mp3',
+        'Сс': 'Сова.mp3',
+        'Тт': 'Тигр.mp3',
+        'Уу': 'Улитка.mp3',
+        'Фф': 'Фламинго.mp3',
+        'Хх': 'Хомяк.mp3',
+        'Цц': 'Цапля.mp3',
+        'Чч': 'Черепаха.mp3',
+        'Шш': 'Шмель.mp3',
+        'Щщ': 'Щука.mp3',
+        'Ъъ': 'Объектив.mp3',
+        'Ыы': 'Лыжи.mp3',
+        'Ьь': 'Лось.mp3',
+        'Ээ': 'Эскимо.mp3',
+        'Юю': 'Юла.mp3',
+        'Яя': 'Ягуар.mp3'
+    };
+
+    document.addEventListener('click', function(e) {
+        const playButton = e.target.closest('.play-btn');
+        if (!playButton) return;
+        
+        e.stopPropagation();
+        
+        const letterBlock = playButton.closest('.letter');
+        if (!letterBlock) return;
+        const header = letterBlock.querySelector('h1');
+        if (!header) return;
+        
+        const letterText = header.textContent.trim();
+        const audioFileName = audioMap[letterText];
+
+        const audioPath = `../audio/${audioFileName}`;
+
+        const audio = new Audio(audioPath);
+        
+        audio.play()
+    });
+});
+

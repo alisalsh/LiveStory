@@ -40,6 +40,9 @@ body {
     grid-template-columns: 1fr 1fr;
     height: 100vh;
     position: relative;
+    background-image: url('../images/bg.svg');
+    background-size: cover;
+   
 }
 
 .divider {
@@ -72,10 +75,6 @@ body {
 .letter {
     height: 650px;
     width: auto;
-    background: rgba(255, 255, 255, 0.1);
-    border-radius: 10px;
-    backdrop-filter: blur(10px);
-    transition: opacity 0.3s ease, transform 0.3s ease;
 }
 
 .letter-hidden {
@@ -205,6 +204,7 @@ p {
         grid-template-columns: 1fr 1fr;
         height: 100vh;
     }
+
     
    .divider {
         left: 50%;
@@ -275,6 +275,8 @@ p {
         width: 20px;
         height: 20px;
     }
+
+
 }
 
 /* Медиазапрос для вертикального планшета */
