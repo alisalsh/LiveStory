@@ -28,7 +28,7 @@ function openBook() {
 
 function openBookStory() {
     console.log('Функция openBookStory вызвана!');
-    window.location.href = 'bookreader.html';
+    window.location.href = 'src/bookreader.html';
 }
 
 document.addEventListener('DOMContentLoaded', function () {

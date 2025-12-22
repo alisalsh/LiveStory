@@ -224,7 +224,7 @@ document.head.appendChild(style);
 
 function goHome() {
     console.log('Функция goHome вызвана!');
-    window.location.href = 'index.html';
+    window.location.href = '../index.html';
 }
 
 
